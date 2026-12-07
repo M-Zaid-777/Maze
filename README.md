@@ -1,37 +1,29 @@
-# Maze
+# Maze Logistics Website
 
-Static **Maze Logistics** website with Dutch-language company and service content. Built with HTML, CSS, JavaScript, and bundled assets to present a logistics business through a small multi-page site.
+A small static website for Maze Logistics, with Dutch-language company and service content. It uses HTML, CSS, JavaScript, and bundled images and other assets.
 
-## Features
+## Pages and features
 
-- Homepage, company information, and service pages.
-- A separate request page supplied as `raq.html`.
-- Shared branding, navigation, and visual assets.
+- A homepage, company information page, and service overview.
+- A request page supplied as `raq.html`.
+- Shared navigation, branding, and visual assets.
 
-## Project structure
+## Project files
 
-- `index.html` — homepage.
-- `about.html` — company information.
-- `services.html` — service overview.
-- `raq.html` — request page.
-- `assets/` — shared site resources.
+- `index.html` is the homepage.
+- `about.html` contains company information.
+- `services.html` describes the services.
+- `raq.html` is the supplied request page.
+- `assets/` contains shared site resources.
 
-## Technology
+## Run it locally
 
-HTML, CSS, and JavaScript.
+From the repository folder, start a static web server with `python -m http.server 8000`, then open `http://localhost:8000`. Keep the `assets/` folder beside the HTML pages.
 
-## Local setup
+## Hosting
 
-Serve the repository root with a static web server, for example `python -m http.server 8000`, then open `http://localhost:8000`. Keep the asset directories alongside the HTML pages.
-
-## Deployment
-
-Use GitHub Pages with the `main` branch and repository root. No backend runtime is included.
-
-## Repository contents
-
-Source files and supplied assets are retained. Generated build output and Python caches are excluded. Keep private credentials in local environment configuration.
+The site is deployed with GitHub Pages from the `main` branch and repository root. It has no backend runtime.
 
 ## License
 
-No project license was supplied. Review ownership and third-party asset licenses before redistribution.
+No license file was included with the project. Confirm ownership and asset permissions before redistributing it.
