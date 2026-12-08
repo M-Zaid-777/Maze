@@ -7,7 +7,7 @@ A small static website for Maze Logistics, with Dutch-language company and servi
 ## Pages and features
 
 - A homepage, company information page, and service overview.
-- A request page supplied as `raq.html`.
+- A quote request page at `raq.html`, currently marked as under development. It has no request form yet.
 - Shared navigation, branding, and visual assets.
 
 ## Project files
