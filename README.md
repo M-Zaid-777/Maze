@@ -2,6 +2,8 @@
 
 A small static website for Maze Logistics, with Dutch-language company and service content. It uses HTML, CSS, JavaScript, and bundled images and other assets.
 
+**Live site:** [Open Maze Logistics](https://m-zaid-777.github.io/Maze/)
+
 ## Pages and features
 
 - A homepage, company information page, and service overview.
