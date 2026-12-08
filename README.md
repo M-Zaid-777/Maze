@@ -1,6 +1,6 @@
 # Maze Logistics Website
 
-A small static website for Maze Logistics, with Dutch-language company and service content. It uses HTML, CSS, JavaScript, and bundled images and other assets.
+A small static website for Maze Logistics, with Dutch-language company and service content. The pages use HTML, CSS, Bootstrap, and local images.
 
 **Live site:** [Open Maze Logistics](https://m-zaid-777.github.io/Maze/)
 
@@ -25,6 +25,11 @@ From the repository folder, start a static web server with `python -m http.serve
 ## Hosting
 
 The site is deployed with GitHub Pages from the `main` branch and repository root. It has no backend runtime.
+
+## Known limitations
+
+- The quote request page is a placeholder. To accept quote requests, it still needs a form and a submission service. The footer already offers email, phone, and WhatsApp contact links.
+- Bootstrap, Bootstrap Icons, and jQuery load from third-party CDNs. The embedded map also requires an internet connection.
 
 ## License
 
